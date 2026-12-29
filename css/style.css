@@ -1080,3 +1080,5 @@ section[id] { scroll-margin-top:112px; }
 }
 .credit a { color:#fff; font-weight:700; text-decoration:underline; }
 .credit a:hover { color:var(--saffron); }
+
+.profile .edu { margin:0 0 10px; font-size:13px; line-height:1.6; color:var(--deep); }
