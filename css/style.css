@@ -1039,7 +1039,7 @@ section[id] { scroll-margin-top:112px; }
 .team-more { text-align:center; margin-top:28px; }
 .profiles { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
 .profile {
-  width:300px;
+  width:350px;
   max-width:100%;
   background:#fff;
   border:1px solid #f0e7dc;
