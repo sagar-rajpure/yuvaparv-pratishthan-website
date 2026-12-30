@@ -1035,38 +1035,48 @@ section[id] { scroll-margin-top:112px; }
   .brand img { width:60px; height:60px; }
 }
 
-/* ---------- Committee profiles ---------- */
-.team-more { text-align:center; margin-top:28px; }
-.profiles { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
-.profile {
-  width:350px;
-  max-width:100%;
+/* ---------- Committee list ---------- */
+.officer-list {
+  list-style:none;
+  margin:0 auto;
+  padding:0;
+  max-width:860px;
   background:#fff;
   border:1px solid #f0e7dc;
+  border-top:4px solid var(--saffron);
   border-radius:16px;
-  padding:26px 20px;
-  text-align:center;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
+  box-shadow:var(--shadow);
 }
-.photo {
-  width:150px;
-  height:150px;
-  border-radius:50%;
-  overflow:hidden;
-  position:relative;
-  background:#ffeadc;
+.officer {
   display:grid;
-  place-items:center;
-  margin-bottom:16px;
+  grid-template-columns:130px 1fr auto;
+  align-items:center;
+  gap:20px;
+  padding:24px 28px;
+  border-bottom:1px solid var(--line);
 }
-.photo span { font-size:52px; font-weight:800; color:var(--saffron); }
-.photo img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
-.profile .role { color:var(--saffron); font-size:13px; font-weight:800; }
-.profile h3 { margin:6px 0 10px; font-size:19px; }
-.profile p { margin:0 0 4px; font-size:14px; line-height:1.7; color:var(--muted); }
-.profile .mobile { margin-top:auto; padding-top:14px; font-weight:700; }
+.officer:last-child { border-bottom:0; }
+.officer .role {
+  justify-self:start;
+  background:#fff0e5;
+  color:var(--deep);
+  border-radius:30px;
+  padding:6px 14px;
+  font-size:13px;
+  font-weight:800;
+}
+.officer h3 { margin:0; font-size:20px; }
+.officer .mobile { font-weight:700; white-space:nowrap; }
+
+@media(max-width:700px) {
+  .officer {
+    grid-template-columns:1fr;
+    gap:10px;
+    padding:20px;
+    text-align:center;
+  }
+  .officer .role { justify-self:center; }
+}
 
 /* ---------- Footer credit ---------- */
 .footer-inner { flex-wrap:wrap; }
@@ -1080,5 +1090,3 @@ section[id] { scroll-margin-top:112px; }
 }
 .credit a { color:#fff; font-weight:700; text-decoration:underline; }
 .credit a:hover { color:var(--saffron); }
-
-.profile .edu { margin:0 0 10px; font-size:13px; line-height:1.6; color:var(--deep); }
